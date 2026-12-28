@@ -17,12 +17,23 @@
     .post a:hover { color: #7a5c45; }
     .post h2 { margin: 0 0 10px; font-size: 32px; line-height: 1.08; }
     .date { color: #77736d; font-family: Arial, sans-serif; font-size: 14px; }
+    .browse { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 36px; }
+    .browse a { font:600 15px Arial,sans-serif; border-radius:26px; background:#16383e; color:#fff; text-decoration:none; padding:13px 21px; }
+    .browse a + a { background:#e6ded3; color:#312921; }
+    .browse a:hover { background:#7a5c45; color:white; }
+    .section { font-size:36px; margin:46px 0 20px; letter-spacing:-.03em; }
+    .post h2 { overflow-wrap:anywhere; }
+    @media(max-width:540px){main{padding:38px 19px 60px}.post h2{font-size:25px} .browse a{font-size:14px;padding:11px 15px} h1{margin-bottom:26px}}
   </style>
 </head>
 <body>
   <main>
     <div class="kicker">All Blog Posts</div>
     <h1>Field Notes</h1>
+    <nav aria-label="Browse Global Travel Turist" class="browse">
+      <a href="/journal/">Travel journal</a>
+      <a href="/journal/#fiction">Fiction &amp; satire</a>
+    </nav>
     <ul class="posts">
       <li class="post">
         <a href="/posts/two-cities-two-rhythms-hong-kong-goiania/"><h2>Two Cities, Two Rhythms: Hong Kong and Goiânia</h2></a>
@@ -31,6 +42,104 @@
       <li class="post">
         <a href="/posts/broken-elevator-hong-kong-memo-in-dna-goiania/"><h2>Broken Elevator Hong Kong Memo in DNA Goiania</h2></a>
         <div class="date">December 28, 2026</div>
+      </li>
+    </ul>
+    <h2 class="section">Travel journal</h2>
+    <ul class="posts">
+      <li class="post">
+        <a href="/journal/digital-nomad-life-goiania-brazil.html"><h2 lang="en">Quality Over Quantity: My Digital Nomad Life in Goiânia, Brazil</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Goiânia &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/celina-hotel-apartment-da-nang-customer-journey.html"><h2 lang="en">My Stay at Celina Hotel &amp; Apartment in Da Nang: A Customer Journey Review</h2></a>
+        <div class="date">Vietnam &nbsp; / &nbsp; Da Nang &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/tap-lounge-lisbon-airport-travel-diary.html"><h2 lang="en">An Uncomfortable Moment in the TAP Lounge at Lisbon Airport</h2></a>
+        <div class="date">Portugal &nbsp; / &nbsp; Lisbon &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/santorini-athens-taxi-price-comparison.html"><h2 lang="en">Santorini to Athens: How I Saved Money on Greek Taxis</h2></a>
+        <div class="date">Greece &nbsp; / &nbsp; Santorini &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/fortaleza-beach-class-facial-recognition-access-denied.html"><h2 lang="en">Access Denied in Fortaleza: When a Three-Night Booking Becomes Two in the System</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Fortaleza &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/santorini-brown-spots-door-coastal-maintenance.html"><h2 lang="en">The Brown Spots of Santorini: What Happens to Buildings by the Aegean Sea?</h2></a>
+        <div class="date">Greece &nbsp; / &nbsp; Santorini &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/brazil-cash-no-change-pix-travel.html"><h2 lang="en">No Change, No Pizza? A European Tourist Discovers Brazil&#x27;s Digital Payments</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Goiânia & Fortaleza &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/athens-hotel-housekeeping-room-privacy.html"><h2 lang="en">An Unwanted Wake-Up: Privacy and Housekeeping in an Athens Hotel</h2></a>
+        <div class="date">Greece &nbsp; / &nbsp; Athens &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/changing-airbnb-apartments-goiania-refund.html"><h2 lang="en">Changing Apartments in Goiânia: How Airbnb Support Helped Me Move</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Goiânia &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/santorini-supermarket-delivery-ab-vasilopoulos-diary.html"><h2 lang="en">Grocery Delivery in Santorini: A Delicious Dinner and an Unexpected Reaction</h2></a>
+        <div class="date">Greece &nbsp; / &nbsp; Santorini &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/fortaleza-hotel-keypad-bank-notification.html"><h2 lang="en">A Hotel Door Keypad and an Unexpected Bank Notification in Fortaleza</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Fortaleza &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/setor-bueno-goiania-smart-condo-groceries.html"><h2 lang="en">A Week in Setor Bueno: Smart Condos, Coffee and Brazilian Groceries</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Goiânia &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/athens-tourist-police-santorini-complaint-experience.html"><h2 lang="en">Trying to File a Tourist Complaint in Athens: My Santorini Experience</h2></a>
+        <div class="date">Greece &nbsp; / &nbsp; Athens &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/goiania-apartment-diary-indoor-comfort.html"><h2 lang="en">When My Apartment Stopped Feeling Like Home: A Goiânia Diary</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Goiânia &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/greek-hotel-mini-fridge-cleanliness-funny-review.html"><h2 lang="en">Hotel Hopping: The Mini-Fridge That Wouldn&#x27;t Let Me Sleep</h2></a>
+        <div class="date">Greece &nbsp; / &nbsp; Greece &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/goiania-luxury-apartment-noise-air-quality-diary.html"><h2 lang="en">When a Luxury Apartment Doesn&#x27;t Feel Comfortable: My Goiânia Travel Diary</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Goiânia &nbsp; · &nbsp; 3 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/fortaleza-spor-uber-oplata-polski-tlumacz.html"><h2 lang="pl">Fortaleza: Spór o dodatkową opłatę za przejazd i potrzeba tłumacza</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Fortaleza &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/comfort-hotel-goiania-room-811-vio-review.html"><h2 lang="en">A Cheap Hotel Deal Turned Into a Disappointment: Room 811 in Goiânia</h2></a>
+        <div class="date">Brazil &nbsp; / &nbsp; Goiânia &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/santorini-windy-morning-dust-travel-diary.html"><h2 lang="en">A Windy Morning in Santorini: When Dust Interrupted My Stay</h2></a>
+        <div class="date">Greece &nbsp; / &nbsp; Santorini &nbsp; · &nbsp; 2 min read</div>
+      </li>
+    </ul>
+    <h2 class="section">Fiction &amp; satire</h2>
+    <ul class="posts">
+      <li class="post">
+        <a href="/journal/pale-ledger-fiction-financial-thriller.html"><h2 lang="en">The Pale Ledger: A Financial Thriller on the Road</h2></a>
+        <div class="date">Fiction &nbsp; / &nbsp; Thriller &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/double-black-sun-double-seo-idiot-santorini-satire.html"><h2 lang="en">The Double Black Sun and the Double SEO Idiot: A Santorini Comedy</h2></a>
+        <div class="date">Fiction &nbsp; / &nbsp; Satire &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/tea-bag-mystery-fiction-hotel-detective.html"><h2 lang="en">The Tea Bag Mystery: A Hotel Detective Story</h2></a>
+        <div class="date">Fiction &nbsp; / &nbsp; Mystery &nbsp; · &nbsp; 2 min read</div>
+      </li>
+      <li class="post">
+        <a href="/journal/two-alligators-da-nang-beach-satire.html"><h2 lang="en">The Two Alligators of Da Nang Beach: A Satirical Travel Story</h2></a>
+        <div class="date">Fiction &nbsp; / &nbsp; Satire &nbsp; · &nbsp; 2 min read</div>
       </li>
     </ul>
   </main>
