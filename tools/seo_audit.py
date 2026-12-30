@@ -3,6 +3,8 @@ from urllib.parse import urlsplit, urljoin, unquote
 from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 BASE='https://globaltravelturist-creator.github.io/'
+# Google's ownership verification file contains a plain-text token, not a page title.
+GOOGLE_VERIFICATION_FILE = Path('google962c2e6376c65251.html')
 class Page(HTMLParser):
  def __init__(self):
   super().__init__(); self.links=[]; self.alt=[]; self.title=False
@@ -23,7 +25,7 @@ for loc in ET.parse('sitemap.xml').getroot().iter('{http://www.sitemaps.org/sche
  if not target(loc.text).is_file(): errors.append(('sitemap',loc.text))
 for f,p in pages.items():
  u=urljoin(BASE,str(f))
- if not p.title: errors.append(('title',str(f)))
+ if f != GOOGLE_VERIFICATION_FILE and not p.title: errors.append(('title',str(f)))
  for link in p.links:
   v=urljoin(u,link)
   if urlsplit(v).netloc==urlsplit(BASE).netloc and not target(v).exists(): errors.append(('link',str(f),link))
