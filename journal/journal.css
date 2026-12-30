@@ -143,3 +143,22 @@ dialog input{width:100%;padding:12px;border:1px solid #708685;border-radius:5px;
  footer .wrap>*{margin-right:16px}
  .actions,.notes>div{gap:6px}
 }
+
+/* In-text references and optional reading notes */
+.prose a.reading-link{
+ color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;
+ text-underline-offset:.16em;text-decoration-skip-ink:auto
+}
+.prose a.reading-link:hover,.prose a.reading-link:focus-visible{color:var(--ink);text-decoration-thickness:2px}
+.reading{margin:2.65rem 0 0;font:1rem/1.65 system-ui,Arial,sans-serif;border-bottom:1px solid var(--line)}
+.prose .reading h2{font-size:1.85rem;margin:0 0 .75rem}
+.reading p{font-size:.95rem}
+.reading details{border-top:1px solid var(--line)}
+.reading summary{display:flex;align-items:center;width:100%;padding:14px 0;min-height:52px;line-height:1.4;text-align:left}
+.reading summary span{font-size:.79rem;letter-spacing:.02em;color:var(--accent);margin-left:auto;padding-left:14px}
+.reading summary:after{content:"+";font-size:1.36rem;min-width:1.15em;line-height:1;text-align:center}
+.reading details[open] summary:after{content:"−"}
+.reading ul{margin:.1rem 0 1.35rem;padding-left:1.3em}
+.reading li{padding-left:.18em;margin:.75em 0}
+.reading li::marker{color:var(--accent)}
+@media(max-width:510px){.reading li{line-height:1.85}.reading summary{font-size:1rem}}
