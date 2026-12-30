@@ -162,3 +162,16 @@ dialog input{width:100%;padding:12px;border:1px solid #708685;border-radius:5px;
 .reading li{padding-left:.18em;margin:.75em 0}
 .reading li::marker{color:var(--accent)}
 @media(max-width:510px){.reading li{line-height:1.85}.reading summary{font-size:1rem}}
+
+/* Journal cross-references and homepage topic guide */
+.prose h2[id],.prose p[id]{scroll-margin-top:1.5rem}
+.story-links{margin:2rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--accent);font:1rem/1.75 system-ui,Arial,sans-serif}
+.story-links .kicker{margin-bottom:.32rem}
+.story-links a{font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--accent)}
+.topics{border-top:1px solid var(--line)}
+.topics>div{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:1.7rem 2rem;margin-top:2rem}
+.topics ul{margin:.55rem 0 0;list-style:none;padding:0}
+.topics li{border-top:1px solid var(--line)}
+.topics a{display:flex;align-items:center;min-height:44px;padding:.65rem 0;line-height:1.4}
+@media(max-width:980px){.topics>div{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:570px){.topics>div{grid-template-columns:1fr}}
