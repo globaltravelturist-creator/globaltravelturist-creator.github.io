@@ -145,3 +145,11 @@ https://globaltravelturist-creator.github.io/destinations/greece/
 https://globaltravelturist-creator.github.io/destinations/vietnam/
 https://globaltravelturist-creator.github.io/destinations/portugal/
 https://globaltravelturist-creator.github.io/search/
+https://globaltravelturist-creator.github.io/destinations/brazil/goiania/
+https://globaltravelturist-creator.github.io/destinations/brazil/fortaleza/
+https://globaltravelturist-creator.github.io/destinations/greece/athens/
+https://globaltravelturist-creator.github.io/destinations/greece/santorini/
+https://globaltravelturist-creator.github.io/destinations/greece/piraeus/
+https://globaltravelturist-creator.github.io/destinations/vietnam/da-nang/
+https://globaltravelturist-creator.github.io/destinations/portugal/lisbon/
+https://globaltravelturist-creator.github.io/destinations/hong-kong/

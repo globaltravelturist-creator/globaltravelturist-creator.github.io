@@ -306,3 +306,6 @@ dialog input{background:var(--paper)}
 @keyframes sail{0%{transform:translate(-11px,0)}25%{transform:translate(-9px,-2px) rotate(2deg)}50%{transform:translate(-6px,0) rotate(-1deg)}75%{transform:translate(-3px,-2px) rotate(1deg)}100%{transform:translate(0,0)}}
 @keyframes rock{50%{transform:translateY(-3px) rotate(-3deg)}}
 @keyframes tide{50%{transform:translateX(3px);opacity:.6}}
+
+/* Destination navigation */
+.destination-breadcrumb ol{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:.5rem 0;margin:0;font-size:.875rem}.destination-breadcrumb li+li:before{content:"›";margin-right:.4rem}.destination-breadcrumb a,.destination-context a{text-decoration:underline;text-underline-offset:.18em}.destination-context{padding:1rem 0}.destination-context ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.65rem 1.5rem;padding-left:1.2rem}.destination-context h2{font-size:1.25rem}
