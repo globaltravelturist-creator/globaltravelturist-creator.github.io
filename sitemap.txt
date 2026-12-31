@@ -153,3 +153,4 @@ https://globaltravelturist-creator.github.io/destinations/greece/piraeus/
 https://globaltravelturist-creator.github.io/destinations/vietnam/da-nang/
 https://globaltravelturist-creator.github.io/destinations/portugal/lisbon/
 https://globaltravelturist-creator.github.io/destinations/hong-kong/
+https://globaltravelturist-creator.github.io/resources/
